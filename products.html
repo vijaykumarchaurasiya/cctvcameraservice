@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Vijay Electronics Unnao</title>
+    <meta name="description"
+        content="Buy Top Quality CCTV Cameras, DVR, NVR, Power Supplies, and Computer Accessories at Vijay Electronics Unnao. Best Prices.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+            padding: 2rem 0;
+        }
+
+        .product-card-lg {
+            background: var(--card-bg);
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s;
+            border: 1px solid var(--border);
+        }
+
+        .product-card-lg:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background: #e2e8f0;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+        }
+
+        .price-tag {
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.25rem;
+            margin: 0.5rem 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><i class="fas fa-microchip"></i> Vijay Electronics</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-item">Home</a></li>
+                    <li><a href="products.html" class="nav-item" style="color: var(--primary)">Products</a></li>
+                    <li><a href="services.html" class="nav-item">Services</a></li>
+                    <li><a href="contact.html" class="nav-item">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container section-padding">
+        <h1 class="text-center mb-2">Our Products</h1>
+        <p class="text-center mb-4" style="color: var(--text-muted); max-width: 600px; margin: 0 auto 4rem;">
+            Best quality security and electronic products. Installation service available for all items.
+        </p>
+
+        <!-- CCTV Section -->
+        <h2 class="mb-1"><img src="img/icon/icon-9.png"
+                style="width: 32px; vertical-align: middle; margin-right: 10px;"> CCTV & Security</h2>
+        <div class="product-grid">
+            <div class="product-card-lg">
+                <img src="img/camera1.png" alt="Dome Camera" class="product-img">
+                <div class="product-info">
+                    <h3>2MP Dome Camera</h3>
+                    <p class="text-muted">CP Plus / Hikvision</p>
+                    <p class="price-tag">₹1,200 - ₹1,800</p>
+                    <p>Indoor HD camera, night vision, clear clarity.</p>
+                </div>
+            </div>
+            <div class="product-card-lg">
+                <img src="img/camera2.png" alt="Bullet Camera" class="product-img">
+                <div class="product-info">
+                    <h3>2MP Bullet Camera</h3>
+                    <p class="text-muted">Weatherproof Outdoor</p>
+                    <p class="price-tag">₹1,400 - ₹2,000</p>
+                    <p>Waterproof, long range night vision, robust body.</p>
+                </div>
+            </div>
+            <div class="product-card-lg">
+                <img src="img/camera3.png" alt="Wireless Camera" class="product-img">
+                <div class="product-info">
+                    <h3>WiFi Smart Camera</h3>
+                    <p class="text-muted">360° Rotate & Talk</p>
+                    <p class="price-tag">₹2,000 - ₹3,500</p>
+                    <p>Connect to phone, 2-way audio, motion detection.</p>
+                </div>
+            </div>
+            <div class="product-card-lg">
+                <img src="img/camera4.png" alt="DVR" class="product-img">
+                <div class="product-info">
+                    <h3>4/8 Channel DVR</h3>
+                    <p class="text-muted">HD Recorder</p>
+                    <p class="price-tag">₹2,500 - ₹4,500</p>
+                    <p>Supports 1TB/2TB hard disk, mobile online view.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Computer Parts -->
+        <h2 class="mb-1" style="margin-top: 3rem;"><img src="img/icon/icon-10.png"
+                style="width: 32px; vertical-align: middle; margin-right: 10px;"> Computer Accessories</h2>
+        <div class="product-grid">
+            <div class="product-card-lg">
+                <img src="img/portfolio-1.jpg" alt="SSD" class="product-img">
+                <div class="product-info">
+                    <h3>SSD High Speed</h3>
+                    <p class="text-muted">128GB / 256GB / 512GB</p>
+                    <p class="price-tag">Start @ ₹1,100</p>
+                    <p>Boost your laptop speed 10x faster.</p>
+                </div>
+            </div>
+            <div class="product-card-lg">
+                <img src="img/portfolio-2.jpg" alt="Keyboard Mouse" class="product-img">
+                <div class="product-info">
+                    <h3>Wireless Keyboard/Mouse</h3>
+                    <p class="text-muted">Dell / HP / Logitech</p>
+                    <p class="price-tag">₹600 - ₹1,500</p>
+                    <p>Comfortable typing, long battery life.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Work Gallery -->
+    <div class="container section-padding" style="padding-top: 0;">
+        <h2 class="mb-2"><i class="fas fa-images"></i> Recent Projects</h2>
+        <div class="product-grid">
+            <div class="product-card-lg">
+                <img src="img/portfolio-3.jpg" alt="Office Setup" class="product-img">
+                <div class="product-info">
+                    <h3>Office CCTV Setup</h3>
+                    <p class="text-muted">Complete installation for a corporate office.</p>
+                </div>
+            </div>
+            <div class="product-card-lg">
+                <img src="img/portfolio-4.jpg" alt="Home Security" class="product-img">
+                <div class="product-info">
+                    <h3>Home Security</h3>
+                    <p class="text-muted">Secure home automation and camera system.</p>
+                </div>
+            </div>
+            <div class="product-card-lg">
+                <img src="img/portfolio-5.jpg" alt="Lab Repair" class="product-img">
+                <div class="product-info">
+                    <h3>Lab Maintenance</h3>
+                    <p class="text-muted">Computer lab maintenance and repair.</p>
+                </div>
+            </div>
+            <div class="product-card-lg">
+                <img src="img/portfolio-6.jpg" alt="Store Service" class="product-img">
+                <div class="product-info">
+                    <h3>Retail Store Setup</h3>
+                    <p class="text-muted">POS and security setup for retail shop.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Same Chat Widget as Index -->
+    <button id="chat-toggle" class="chat-toggle">
+        <i class="fab fa-whatsapp"></i>
+    </button>
+    <!-- Chat window HTML would be dynamically injected or copied here. For simplicity, I'll rely on the user navigating or adding it to footer include if this was PHP/components. I will re-add the minimal markup -->
+    <div id="chat-window" class="chat-window">
+        <div class="chat-header">
+            <span><i class="fas fa-robot"></i> VIJAY AI Assistant</span>
+            <button id="chat-close" class="close-btn"><i class="fas fa-times"></i></button>
+        </div>
+        <div id="chat-messages" class="chat-messages"></div>
+        <div class="chat-input-area">
+            <input type="text" id="chat-input" class="chat-input" placeholder="Ask about CCTV, Price...">
+            <button id="send-btn" class="send-btn"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Vijay Electronics Unnao</title>
+    <meta name="description"
+        content="Professional Repair Services for Laptop, Desktop, LED TV and CCTV. Annual Maintenance Contract (AMC) available.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><i class="fas fa-microchip"></i> Vijay Electronics</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-item">Home</a></li>
+                    <li><a href="products.html" class="nav-item">Products</a></li>
+                    <li><a href="services.html" class="nav-item" style="color: var(--primary)">Services</a></li>
+                    <li><a href="contact.html" class="nav-item">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container section-padding">
+        <h1 class="text-center mb-4">Our Services</h1>
+
+        <!-- CCTV Service -->
+        <div class="mb-4" style="display: flex; gap: 2rem; align-items: center; flex-wrap: wrap;">
+            <div style="flex: 1; min-width: 300px;">
+                <img src="img/camera5.png" alt="CCTV Technician" style="border-radius: 1rem; width: 100%;">
+            </div>
+            <div style="flex: 1; min-width: 300px;">
+                <h2><img src="img/icon/icon-1.png" style="width: 40px; vertical-align: middle; margin-right: 10px;">
+                    CCTV Camera Installation</h2>
+                <p class="mb-1">We provide end-to-end security solutions for homes, offices, and shops.</p>
+                <ul style="margin-left: 1.5rem; list-style: disc; color: var(--text-muted);">
+                    <li>New Camera Installation (HD / IP)</li>
+                    <li>DVR Setup & Online Mobile View Config</li>
+                    <li>Shift Old Setup to New Location</li>
+                    <li>Cable Repair & Maintenance</li>
+                </ul>
+                <p style="margin-top: 1rem; font-weight: bold;">Installation Charge: ₹200 - ₹350 per camera</p>
+                <a href="contact.html" class="btn btn-primary" style="margin-top: 1rem;">Book Tech Visit</a>
+            </div>
+        </div>
+
+        <!-- Laptop Service -->
+        <div class="mb-4"
+            style="display: flex; gap: 2rem; align-items: center; flex-wrap: wrap; flex-direction: row-reverse;">
+            <div style="flex: 1; min-width: 300px;">
+                <img src="img/about1.png" alt="Laptop Repair" style="border-radius: 1rem; width: 100%;">
+            </div>
+            <div style="flex: 1; min-width: 300px;">
+                <h2><img src="img/icon/icon-3.png" style="width: 40px; vertical-align: middle; margin-right: 10px;">
+                    Laptop & Desktop Repair</h2>
+                <p class="mb-1">Complete hardware and software solutions for your computer.</p>
+                <ul style="margin-left: 1.5rem; list-style: disc; color: var(--text-muted);">
+                    <li>Windows Format & Installation (7, 10, 11)</li>
+                    <li>Slow Laptop Speed Up (SSD Upgrade)</li>
+                    <li>Keyboard & Screen Replacement</li>
+                    <li>No Display / Dead Laptop Repair</li>
+                    <li>Anti-Virus Installation</li>
+                </ul>
+                <p style="margin-top: 1rem; font-weight: bold;">Service Charge: Starts ₹300</p>
+                <a href="contact.html" class="btn btn-primary" style="margin-top: 1rem;">Get Estimate</a>
+            </div>
+        </div>
+
+        <!-- LED TV Service -->
+        <div class="mb-4" style="display: flex; gap: 2rem; align-items: center; flex-wrap: wrap;">
+            <div style="flex: 1; min-width: 300px;">
+                <img src="img/carousel-2.jpg" alt="TV Repair" style="border-radius: 1rem; width: 100%;">
+            </div>
+            <div style="flex: 1; min-width: 300px;">
+                <h2><img src="img/icon/icon-6.png" style="width: 40px; vertical-align: middle; margin-right: 10px;"> LED
+                    TV Repair</h2>
+                <p class="mb-1">Expert repair for Sony, Samsung, LG, Mi, and all Chinese brands.</p>
+                <ul style="margin-left: 1.5rem; list-style: disc; color: var(--text-muted);">
+                    <li>Broken / No Display Solutions</li>
+                    <li>Backlight Change (Sound coming, no picture)</li>
+                    <li>Motherboard Repair</li>
+                    <li>Power Supply Issues</li>
+                </ul>
+                <p style="margin-top: 1rem; font-weight: bold;">Inspection Charge: Free at Shop</p>
+                <a href="contact.html" class="btn btn-primary" style="margin-top: 1rem;">Call Now</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Chat Widget Markup -->
+    <button id="chat-toggle" class="chat-toggle">
+        <i class="fab fa-whatsapp"></i>
+    </button>
+    <div id="chat-window" class="chat-window">
+        <div class="chat-header">
+            <span><i class="fas fa-robot"></i> VIJAY AI Assistant</span>
+            <button id="chat-close" class="close-btn"><i class="fas fa-times"></i></button>
+        </div>
+        <div id="chat-messages" class="chat-messages"></div>
+        <div class="chat-input-area">
+            <input type="text" id="chat-input" class="chat-input" placeholder="Ask about CCTV, Price...">
+            <button id="send-btn" class="send-btn"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
